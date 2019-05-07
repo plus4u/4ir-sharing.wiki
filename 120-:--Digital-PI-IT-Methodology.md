@@ -9,7 +9,7 @@
 	
 ## 2. Digital PI/IT Strategy 수립 
  
-*  
+* 디지털 PI 수립 방법론 
 [Digital PI Methodology](https://blog.naver.com/gwihyeonseo/221530901425)
 
 *  현상분석
